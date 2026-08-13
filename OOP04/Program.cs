@@ -10,7 +10,23 @@
             ////---------------------------------------------------------------------
             ////b) Why is abstraction considered one of the four pillars of OOP?
             ////it hides implementation details, reduces complexity, and makes the code easier to maintain and reuse
-           
+
+
+
+
+
+
+            #endregion
+            #region Question2
+            ////a) What is the difference between an Abstract Class and an Interface?
+            ////Abstract : A class that can contain both implemented and abstract members, and other classes can inherit from it
+            ////interface : A contract that defines members that a class must implement
+            ////------------------------------------------------------------------
+            ////b) When would you choose an Interface instead of an Abstract Class?
+            //// when we want to define a common contract or behavior that different classes must implement, even if they are not related by inheritance
+            ////-----------------------------------------------------------------
+            ////c) Can a class inherit from multiple abstract classes? Can it implement multiple interfaces?
+            ////no,it not supported in c#,but can implemnt a multiple interfaces
 
 
 
