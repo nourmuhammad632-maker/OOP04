@@ -1,4 +1,7 @@
-﻿namespace OOP04
+﻿using OOP04.Classes;
+using OOP04.Interfaces;
+
+namespace OOP04
 {
     internal class Program
     {
@@ -31,6 +34,37 @@
 
 
 
+
+            #endregion
+            #region Question3
+            //
+            //StandardShipment standardShipment = new StandardShipment("SH001", "Laptop", 3m, 80m, new DeliveryAddress("Zagzig", "TOLBA OWIDA ", 19));
+            //ExpressShipment expressShipment = new ExpressShipment("SH002", "Mobile phone ", 2m, 100m, new DeliveryAddress("cairo", "Nasr city", 10),30m);
+            //InternationalShipment internationalShipment = new InternationalShipment("SH003", "Television", 8m, 120m, new DeliveryAddress("Munich", "Kaufingerstrabe", 11), "Germany", 100m);
+
+            //IInsurable[] insurable =
+            //{
+            //    standardShipment,
+            //     expressShipment,
+            //     internationalShipment
+            //};
+            //DeliveryCenter center = new DeliveryCenter("Center");
+            //Console.WriteLine("==========================================\nDelivery Center\n==========================================\n");
+            //center.AddShipment(standardShipment);
+            //center.AddShipment(expressShipment);
+            //center.AddShipment(internationalShipment);
+            //center.PrintAllShipments();
+
+            //Console.WriteLine("===== Tracking Status =====");
+            //center.PrintTrackingStatues();
+            //Console.WriteLine("===============================");
+            //Console.WriteLine("\nInsurance\n");
+            //foreach (IInsurable insurable1 in insurable)
+            //{
+            //    Console.WriteLine($"Insurance {insurable1.CalculateInsurance()} EGP");
+            //}
+            //Console.WriteLine("===============================");
+            //Console.WriteLine("Interface Polymorphism Demonstrated Successfully.");
 
             #endregion
 
